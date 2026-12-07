@@ -5,7 +5,7 @@ module com {
     requires org.aspectj.runtime;
     requires java.logging;
 
-    opens com.logistics to javafx.fxml;
+    opens com.logistics to javafx.fxml, org.junit.platform.commons;
 
     exports com.logistics;
 }
