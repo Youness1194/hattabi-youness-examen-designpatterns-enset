@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.logistics.ExpeditionTest" time="1.589" tests="13" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Lenovo\Desktop\Exam-ds\logistics\target\test-classes;C:\Users\Lenovo\Desktop\Exam-ds\logistics\target\classes;C:\Users\Lenovo\.m2\repository\org\aspectj\aspectjrt\1.9.27\aspectjrt-1.9.27.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Lenovo\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Lenovo\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Casablanca"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\Lenovo\AppData\Local\Temp\surefire4590057747230801930\surefirebooter-20261207164721980_3.jar C:\Users\Lenovo\AppData\Local\Temp\surefire4590057747230801930 2026-12-07T16-47-20_143-jvmRun1 surefire-20261207164721980_1tmp surefire_0-20261207164721980_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Lenovo\Desktop\Exam-ds\logistics\target\test-classes;C:\Users\Lenovo\Desktop\Exam-ds\logistics\target\classes;C:\Users\Lenovo\.m2\repository\org\aspectj\aspectjrt\1.9.27\aspectjrt-1.9.27.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1.jar;C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1-win.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Lenovo\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Lenovo\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\Lenovo\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Lenovo"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Lenovo\Desktop\Exam-ds\logistics"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Lenovo\AppData\Local\Temp\surefire4590057747230801930\surefirebooter-20261207164721980_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="Lenovo"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Lenovo\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Lenovo\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Users\Lenovo\Desktop\Exam-ds\logistics"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Oracle\WINDOWS.X64_193000_db_home\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\ProgramData\ComposerSetup\bin;C:\apache-maven-3.9.6\bin;C:\Program Files\Git\cmd;C:\Program Files\CMake\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Go\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\cloudflared\;C:\Program Files\Java\jdk-21.0.10\bin;C:\Users\Lenovo\.local\bin;C:\Users\Lenovo\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Lenovo\AppData\Local\Programs\Python\Python313\;C:\Users\Lenovo\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Lenovo\AppData\Local\Programs\Python\Python311\;C:\Users\Lenovo\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\Lenovo\AppData\Local\Microsoft\WindowsApps;C:\Users\Lenovo\AppData\Local\Programs\Microsoft VS Code\bin;C:\PHP;C:\Users\Lenovo\AppData\Roaming\Composer\vendor\bin;C:\Users\Lenovo\AppData\Local\GitHubDesktop\bin;C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\bin\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\protoc-26.0-win64\bin;C:\Program Files\PostgreSQL\16\bin;C:\Program Files\CMake\bin;C:\Program Files\Java\jdk-17\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1\bin;;C:\Users\Lenovo\Downloads\Programs\yt-dlp;C:\Program Files\MongoDB\Server\8.2\bin;C:\Program Files\MongoDB\mongosh-2.5.9-win32-x64\bin;C:\aria2-1.37.0-win-64bit-build1;C:\Users\Lenovo\go\bin;C:\Users\Lenovo\AppData\Roaming\npm;C:\Users\Lenovo\.dotnet\tools;C:\Program Files\Mosquitto;C:\Users\Lenovo\Downloads\flutter\bin;C:\Users\Lenovo\AppData\Local\Android\Sdk\emulator;C:\Users\Lenovo\AppData\Local\Android\Sdk\platform-tools;C:\Users\Lenovo\AppData\Local\Microsoft\WinGet\Links;C:\Users\Lenovo\AppData\Local\Programs\Ollama;C:\Users\Lenovo\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;;c:\Users\Lenovo\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\Lenovo\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Lenovo\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="callsAreJournalised" classname="com.logistics.ExpeditionTest" time="0.575">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.expedier -> EXCEPTION IllegalStateException: Operation refusee (expedier) a l'etat EN_TRANSIT
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> EXCEPTION IllegalStateException: Operation refusee (expedier) a l'etat EN_TRANSIT
+]]></system-err>
+  </testcase>
+  <testcase name="brokenChainIsInvalid" classname="com.logistics.ExpeditionTest" time="0.075">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.estimerCout -> EXCEPTION IllegalStateException: Itineraire invalide: estimation impossible
+]]></system-err>
+  </testcase>
+  <testcase name="unsubscribeStopsNotifications" classname="com.logistics.ExpeditionTest" time="0.093">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.abonner -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.desabonner -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="fullLifecycle" classname="com.logistics.ExpeditionTest" time="0.077">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.confirmerLivraison -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="subscribersAreNotifiedOnSuccessfulTransitionsOnly" classname="com.logistics.ExpeditionTest" time="0.104">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.abonner -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat PREPARATION
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat PREPARATION
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.lambda$1 -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.lambda$1 -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.confirmerLivraison -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="itineraryFrozenAfterShipping" classname="com.logistics.ExpeditionTest" time="0.07">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.ajouterTroncon -> EXCEPTION IllegalStateException: Operation refusee (modifier l'itineraire) a l'etat EN_TRANSIT
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> EXCEPTION IllegalStateException: Operation refusee (modifier l'itineraire) a l'etat EN_TRANSIT
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.retirerDernierTroncon -> EXCEPTION IllegalStateException: Operation refusee (modifier l'itineraire) a l'etat EN_TRANSIT
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.retirerDernierTroncon -> EXCEPTION IllegalStateException: Operation refusee (modifier l'itineraire) a l'etat EN_TRANSIT
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getItineraire -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="startsInPreparation" classname="com.logistics.ExpeditionTest" time="0.049">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="emptyItineraryCannotBeEstimatedOrShipped" classname="com.logistics.ExpeditionTest" time="0.031">
+    <system-err><![CDATA[Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.estimerCout -> EXCEPTION IllegalStateException: Itineraire invalide: estimation impossible
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:25 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> EXCEPTION IllegalStateException: Itineraire invalide: expedition impossible
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> EXCEPTION IllegalStateException: Itineraire invalide: expedition impossible
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="anonymousCannotConfirmDelivery" classname="com.logistics.ExpeditionTest" time="0.094">
+    <system-err><![CDATA[Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> EXCEPTION SecurityException: Acces refuse: le role AGENT est requis pour confirmerLivraison
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="clientCannotShipAndNothingChanges" classname="com.logistics.ExpeditionTest" time="0.044">
+    <system-err><![CDATA[Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.abonner -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> EXCEPTION SecurityException: Acces refuse: le role AGENT est requis pour expedier
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="confirmInPreparationIsRefusedAndStateUnchanged" classname="com.logistics.ExpeditionTest" time="0.035">
+    <system-err><![CDATA[Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat PREPARATION
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat PREPARATION
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="deliveredIsTerminal" classname="com.logistics.ExpeditionTest" time="0.072">
+    <system-err><![CDATA[Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.expedier -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.reference -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.changerEtat -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatEnTransit.confirmerLivraison -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.expedier -> EXCEPTION IllegalStateException: Operation refusee (expedier) a l'etat LIVREE
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.expedier -> EXCEPTION IllegalStateException: Operation refusee (expedier) a l'etat LIVREE
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.refus -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatExpedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat LIVREE
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.confirmerLivraison -> EXCEPTION IllegalStateException: Operation refusee (confirmer la livraison) a l'etat LIVREE
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatLivree.nom -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.getEtat -> SUCCES
+]]></system-err>
+  </testcase>
+  <testcase name="costIsSumOfTroncons" classname="com.logistics.ExpeditionTest" time="0.084">
+    <system-err><![CDATA[Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTronconInterne -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: EtatPreparation.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.ajouterTroncon -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getArrivee -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.getDepart -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.itineraireValide -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.poidsKg -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.politiqueEffective -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: TarifStandard.calculer -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.cout -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.lambda$0 -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Colis.poidsKg -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.politiqueEffective -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: TarifStandard.calculer -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Troncon.cout -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.lambda$0 -> SUCCES
+Dec 07, 2026 4:47:26 PM com.logistics.aspect.LoggingAspect log
+INFO: Expedition.estimerCout -> SUCCES
+]]></system-err>
+  </testcase>
+</testsuite>

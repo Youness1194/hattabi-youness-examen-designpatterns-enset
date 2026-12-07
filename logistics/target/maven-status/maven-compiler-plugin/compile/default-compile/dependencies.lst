@@ -1,0 +1,9 @@
+classpath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1.jar	306:1796654405691
+classpath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1.jar	306:1796654405791
+classpath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1.jar	302:1796654405824
+classpath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1.jar	302:1796654405984
+modulepath:C:\Users\Lenovo\.m2\repository\org\aspectj\aspectjrt\1.9.27\aspectjrt-1.9.27.jar	132612:1796655538472
+modulepath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-controls\21.0.13.1\javafx-controls-21.0.13.1-win.jar	2582587:1796654406198
+modulepath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-graphics\21.0.13.1\javafx-graphics-21.0.13.1-win.jar	5911215:1796654406519
+modulepath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-base\21.0.13.1\javafx-base-21.0.13.1-win.jar	753232:1796654406069
+modulepath:C:\Users\Lenovo\.m2\repository\org\openjfx\javafx-fxml\21.0.13.1\javafx-fxml-21.0.13.1-win.jar	130030:1796654406014

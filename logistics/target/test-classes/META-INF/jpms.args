@@ -1,0 +1,4 @@
+--patch-module
+com.logistics=_
+--add-reads
+com.logistics=ALL-UNNAMED
